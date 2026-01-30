@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawShelter - Animal Rescue & Sanctuary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-2-13v4H8v-4zm6 0v4h-2v-4zm-3 13.5c-2.49 0-4.5-2.01-4.5-4.5H9c0 1.93 1.57 3.5 3.5 3.5s3.5-1.57 3.5-3.5h-1.5c0 2.49-2.01 4.5-4.5 4.5z"/>
+                </svg>
+                PawShelter
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#mission">Mission</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#donate">Donate</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-toggle" onclick="toggleMobileMenu()">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Every Animal Deserves a <span>Loving Home</span></h1>
+                <p>We rescue, rehabilitate, and rehome abandoned animals. Join us in our mission to end animal homelessness and create a world where every paw finds its forever home.</p>
+                <div class="hero-buttons">
+                    <a href="#donate" class="btn btn-primary">❤️ Donate Now</a>
+                    <a href="#programs" class="btn btn-secondary">Explore Programs</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=800&auto=format&fit=crop" alt="Happy dog with family">
+                    <div class="text">
+                        2,500+ Rescued
+                        <span>Animals saved this year</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-card scroll-reveal">
+                <span class="stat-number" data-target="12500">0</span>
+                <div class="stat-label">Animals Rescued</div>
+            </div>
+            <div class="stat-card scroll-reveal">
+                <span class="stat-number" data-target="8500">0</span>
+                <div class="stat-label">Adoptions</div>
+            </div>
+            <div class="stat-card scroll-reveal">
+                <span class="stat-number" data-target="320">0</span>
+                <div class="stat-label">Volunteers</div>
+            </div>
+            <div class="stat-card scroll-reveal">
+                <span class="stat-number" data-target="15">0</span>
+                <div class="stat-label">Years Active</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="section" id="mission">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Our Mission</h2>
+                <p>Dedicated to protecting and improving the lives of animals through direct care, education, and advocacy.</p>
+            </div>
+            <div class="mission-grid">
+                <div class="mission-card scroll-reveal">
+                    <div class="mission-icon">🏠</div>
+                    <h3>Rescue & Shelter</h3>
+                    <p>We provide immediate shelter and medical care for abandoned, abused, and neglected animals across the region. Our facilities operate 365 days a year.</p>
+                </div>
+                <div class="mission-card scroll-reveal">
+                    <div class="mission-icon">🏥</div>
+                    <h3>Medical Care</h3>
+                    <p>Our veterinary team provides life-saving treatments, vaccinations, spay/neuter services, and rehabilitation for injured wildlife and domestic animals.</p>
+                </div>
+                <div class="mission-card scroll-reveal">
+                    <div class="mission-icon">❤️</div>
+                    <h3>Forever Homes</h3>
+                    <p>We carefully match rescued animals with loving families through our thorough adoption process, ensuring perfect companionship and lifelong happiness.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="section programs" id="programs">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Our Programs</h2>
+                <p>Comprehensive initiatives designed to address every aspect of animal welfare.</p>
+            </div>
+            <div class="programs-grid">
+                <div class="program-card scroll-reveal">
+                    <div class="program-image">
+                        <img src="https://images.unsplash.com/photo-1599443015574-be5fe8a05783?w=800&auto=format&fit=crop" alt="Emergency Rescue Team">
+                        <div class="program-overlay">
+                            <span class="program-tag">24/7 Active</span>
+                        </div>
+                    </div>
+                    <div class="program-content">
+                        <h3>Emergency Rescue Team</h3>
+                        <p>24/7 rapid response unit for animals in crisis situations. We rescue from hoarding situations, natural disasters, and abusive environments.</p>
+                        <div class="program-stats">
+                            <div class="program-stat">
+                                <strong>156</strong>
+                                <span>Active Cases</span>
+                            </div>
+                            <div class="program-stat">
+                                <strong>24hrs</strong>
+                                <span>Response Time</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="program-card scroll-reveal">
+                    <div class="program-image">
+                        <img src="https://images.unsplash.com/photo-1601758124096-1fd661873b95?w=800&auto=format&fit=crop" alt="Foster Network">
+                        <div class="program-overlay">
+                            <span class="program-tag">400+ Families</span>
+                        </div>
+                    </div>
+                    <div class="program-content">
+                        <h3>Foster Network</h3>
+                        <p>Temporary care program connecting rescued animals with volunteer foster families, providing love and socialization until permanent homes are found.</p>
+                        <div class="program-stats">
+                            <div class="program-stat">
+                                <strong>400+</strong>
+                                <span>Foster Families</span>
+                            </div>
+                            <div class="program-stat">
+                                <strong>89%</strong>
+                                <span>Success Rate</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="program-card scroll-reveal">
+                    <div class="program-image">
+                        <img src="pic.jpg" alt="Wildlife Rehabilitation">
+                        <div class="program-overlay">
+                            <span class="program-tag">Rehabilitation</span>
+                        </div>
+                    </div>
+                    <div class="program-content">
+                        <h3>Wildlife Rehabilitation</h3>
+                        <p>Specialized care for injured native wildlife including birds of prey, mammals, and reptiles with the goal of releasing them back to their natural habitat.</p>
+                        <div class="program-stats">
+                            <div class="program-stat">
+                                <strong>650</strong>
+                                <span>Animals Released</span>
+                            </div>
+                            <div class="program-stat">
+                                <strong>78%</strong>
+                                <span>Recovery Rate</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Section -->
+    <section class="section donation" id="donate">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Make a Difference Today</h2>
+                <p>Your generosity directly funds medical treatment, food, shelter, and rescue operations. Every dollar counts.</p>
+            </div>
+            <div class="donation-container scroll-reveal">
+                <div class="donation-amounts">
+                    <button class="amount-btn" onclick="selectAmount(25, this)">$25</button>
+                    <button class="amount-btn" onclick="selectAmount(50, this)">$50</button>
+                    <button class="amount-btn" onclick="selectAmount(100, this)">$100</button>
+                    <button class="amount-btn active" onclick="selectAmount(250, this)">$250</button>
+                    <button class="amount-btn" onclick="selectAmount(500, this)">$500</button>
+                </div>
+                <div class="custom-amount">
+                    <input type="number" id="customAmount" placeholder="Enter custom amount ($)" oninput="clearActive()">
+                </div>
+                <button class="donate-btn" onclick="processDonation()">Donate Now 💙</button>
+                
+                <div class="donation-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="progress-text">
+                        <span>Raised: $84,500</span>
+                        <span>Goal: $100,000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Get In Touch</h2>
+                <p>Whether you're interested in volunteering, adopting, or have questions, we'd love to hear from you.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info scroll-reveal">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <strong>Visit Us</strong>
+                            <p>123 Rescue Lane, Paw Valley<br>California, CA 90210</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <strong>Call Us</strong>
+                            <p>(555) 123-PAWS<br>Mon-Sat: 8am - 6pm</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <strong>Email Us</strong>
+                            <p>rescue@pawshelter.org<br>adoptions@pawshelter.org</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🚨</div>
+                        <div>
+                            <strong>Emergency Hotline</strong>
+                            <p>(555) 911-RESCUE<br>24/7 Emergency Response</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form scroll-reveal">
+                    <form id="contactForm" onsubmit="handleContact(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" required placeholder="">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required placeholder="">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" required placeholder="">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" required placeholder=""></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message 🚀</button>
+                        <div class="success-message" id="successMessage">
+                            Message sent successfully! We'll get back to you within 24 hours.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About PawShelter</h4>
+                <p>Leading animal welfare organization dedicated to rescue, rehabilitation, and responsible pet ownership education since 2009.</p>
+                <div class="social-links">
+                    <a href="#">f</a>
+                    <a href="#">t</a>
+                    <a href="#">i</a>
+                    <a href="#">y</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Adopt a Pet</a></li>
+                    <li><a href="#">Volunteer</a></li>
+                    <li><a href="#">Donate</a></li>
+                    <li><a href="#">Success Stories</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Programs</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Emergency Rescue</a></li>
+                    <li><a href="#">Foster Network</a></li>
+                    <li><a href="#">Wildlife Rehab</a></li>
+                    <li><a href="#">Spay/Neuter Clinic</a></li>
+                    <li><a href="#">Education</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <p>Subscribe to receive updates on rescued animals and events.</p>
+                <input type="email" placeholder="Your email" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: none; margin-top: 1rem;">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 PawShelter. All rights reserved. | Privacy Policy | Terms of Service</p>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="donationModal">
+        <div class="modal-content">
+            <div class="modal-icon">🎉</div>
+            <h3>Thank You!</h3>
+            <p id="modalMessage">Your donation of $250 will help save lives!</p>
+            <button class="modal-btn" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <script>
+        // Navigation scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('active');
+        }
+
+        // Scroll Reveal Animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    
+                    // Animate numbers if it's a stat number
+                    const statNumbers = entry.target.querySelectorAll('.stat-number');
+                    statNumbers.forEach(stat => {
+                        animateNumber(stat);
+                    });
+
+                    // Animate progress bar if in donation section
+                    const progressFill = entry.target.querySelector('.progress-fill');
+                    if (progressFill) {
+                        setTimeout(() => {
+                            progressFill.style.width = '84.5%';
+                        }, 200);
+                    }
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-reveal').forEach((el) => observer.observe(el));
+
+        // Number Counter Animation
+        function animateNumber(element) {
+            const target = parseInt(element.getAttribute('data-target'));
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) {
+                    element.textContent = target.toLocaleString();
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current).toLocaleString();
+                }
+            }, 16);
+        }
+
+        // Donation Logic
+        let selectedAmount = 250;
+
+        function selectAmount(amount, btn) {
+            selectedAmount = amount;
+            document.querySelectorAll('.amount-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            document.getElementById('customAmount').value = '';
+        }
+
+        function clearActive() {
+            document.querySelectorAll('.amount-btn').forEach(b => b.classList.remove('active'));
+            selectedAmount = document.getElementById('customAmount').value || 0;
+        }
+
+        function processDonation() {
+            const customAmt = document.getElementById('customAmount').value;
+            const finalAmount = customAmt || selectedAmount;
+            
+            if (finalAmount > 0) {
+                document.getElementById('modalMessage').textContent = 
+                    `Your donation of $${finalAmount} will provide food, medical care, and shelter for animals in need!`;
+                document.getElementById('donationModal').classList.add('active');
+                
+                // Update progress bar (simulated)
+                const currentRaised = 84500 + parseInt(finalAmount);
+                const percentage = Math.min((currentRaised / 100000) * 100, 100);
+                document.getElementById('progressFill').style.width = percentage + '%';
+            } else {
+                alert('Please select or enter a donation amount');
+            }
+        }
+
+        function closeModal() {
+            document.getElementById('donationModal').classList.remove('active');
+        }
+
+        // Contact Form Handler
+        function handleContact(e) {
+            e.preventDefault();
+            const form = document.getElementById('contactForm');
+            const successMsg = document.getElementById('successMessage');
+            
+            // Simulate form processing
+            const submitBtn = form.querySelector('.submit-btn');
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = 'Sending...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                successMsg.style.display = 'block';
+                form.reset();
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+                
+                setTimeout(() => {
+                    successMsg.style.display = 'none';
+                }, 5000);
+            }, 1500);
+        }
+
+        // Close modal on outside click
+        document.getElementById('donationModal').addEventListener('click', (e) => {
+            if (e.target === e.currentTarget) {
+                closeModal();
+            }
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
